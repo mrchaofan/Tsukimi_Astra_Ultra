@@ -1,0 +1,298 @@
+{
+  "file": "月影.glb",
+  "blender": "5.2.3 LTS",
+  "units": "metres",
+  "space": "Blender world (+Z up)",
+  "checks": {
+    "glb2_header": true,
+    "bin_chunk": true,
+    "self_contained": true,
+    "triangle_primitives": true,
+    "all_indices_in_range": true,
+    "finite_geometry_and_attributes": true,
+    "nonzero_triangle_areas": true,
+    "unit_normals": true,
+    "blender_import": true,
+    "mesh_name_set": true,
+    "material_name_set": true,
+    "triangles_preserved": true,
+    "all_meshes_have_materials": true,
+    "per_mesh_bounds_1um": true,
+    "vertex_counts_by_mesh": true,
+    "from_source_size_1um": true,
+    "from_source_mesh_name_set": true,
+    "tint_presence_• Head": true,
+    "tint_shader_link_• Head": true,
+    "tint_nonuniform_• Head": true,
+    "tint_finite_• Head": true,
+    "tint_data_preserved_• Head": true,
+    "gltf_color_range_• Head": true,
+    "tint_presence_Iris.L": true,
+    "tint_shader_link_Iris.L": true,
+    "tint_nonuniform_Iris.L": true,
+    "tint_finite_Iris.L": true,
+    "tint_data_preserved_Iris.L": true,
+    "gltf_color_range_Iris.L": true,
+    "tint_presence_Iris.R": true,
+    "tint_shader_link_Iris.R": true,
+    "tint_nonuniform_Iris.R": true,
+    "tint_finite_Iris.R": true,
+    "tint_data_preserved_Iris.R": true,
+    "gltf_color_range_Iris.R": true,
+    "toe_ahead_of_heel_L": true,
+    "toe_ahead_of_heel_R": true,
+    "eyes_negative_y_from_head": true,
+    "scarf_positive_y_crescent_negative_y": true,
+    "face_opposes_shoes_in_xy": true,
+    "face_opposes_torso_in_xy": true
+  },
+  "sha256": "ea4af86f8f1d5d35aba9afe81c55f4b8005c2b2d48cd73e26836ce9a26647752",
+  "length_bytes": 18091944,
+  "precision": {
+    "zero_area_triangles_by_mesh": {},
+    "worst_unit_normal_error": 1.1920928955078125e-07
+  },
+  "container": {
+    "meshes": 99,
+    "mesh_nodes": 99,
+    "primitives": 132,
+    "materials": 32,
+    "position_count": 464712,
+    "triangles": 889838,
+    "external_uris": [],
+    "images": 0,
+    "extensions": [
+      "KHR_materials_clearcoat",
+      "KHR_materials_specular",
+      "KHR_materials_sheen",
+      "KHR_materials_anisotropy"
+    ],
+    "required": [],
+    "animations": 0,
+    "skins": 0
+  },
+  "import": {
+    "meshes": 99,
+    "materials_in_use": 32,
+    "vertices": 464712,
+    "triangles": 889838,
+    "bounds_min": [
+      -0.233649999,
+      -0.146723986,
+      2.5e-05
+    ],
+    "bounds_max": [
+      0.234281078,
+      0.1531789,
+      1.620829821
+    ],
+    "size_xyz": [
+      0.467931077,
+      0.299902886,
+      1.620804821
+    ],
+    "mesh_count_changes": [],
+    "largest_mesh_bounds_difference_m": 0.0,
+    "missing_materials": [],
+    "missing_meshes": []
+  },
+  "source": {
+    "record": "重开记录.json",
+    "mesh_count": 99,
+    "size_xyz": [
+      0.467931077,
+      0.299902886,
+      1.620804821
+    ],
+    "max_bounds_difference_m": 0.0,
+    "mesh_vertices_before_export": 449729,
+    "source_polygons": 442224,
+    "omitted_native_hair_curve_objects": 10,
+    "omitted_native_hair_strands": 12092
+  },
+  "tints": {
+    "Yue • Head": {
+      "layer": "Color",
+      "domain": "CORNER",
+      "type": "BYTE_COLOR",
+      "samples": 310752,
+      "layers_connected_to_base_color": [
+        ""
+      ],
+      "rgb_linear_min": [
+        0.147027299,
+        0.036889452,
+        0.035601318
+      ],
+      "rgb_linear_max": [
+        0.846873462,
+        0.552011609,
+        0.445201248
+      ],
+      "alpha_min": 1.0,
+      "max_rgb_difference": 0.004103422164916992,
+      "wire_rgb_linear_min": [
+        0.146047845,
+        0.036885411,
+        0.035144653
+      ],
+      "wire_rgb_linear_max": [
+        0.846873224,
+        0.55201143,
+        0.445201188
+      ],
+      "out_of_range_vertices": 0,
+      "max_srgb8_units_after_clip": 0.5261365854222044
+    },
+    "左眼  •  Iris.L": {
+      "layer": "Color",
+      "domain": "CORNER",
+      "type": "BYTE_COLOR",
+      "samples": 39936,
+      "layers_connected_to_base_color": [
+        ""
+      ],
+      "rgb_linear_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rgb_linear_max": [
+        0.701102018,
+        0.58407861,
+        0.527115226
+      ],
+      "alpha_min": 1.0,
+      "max_rgb_difference": 0.003529071807861328,
+      "wire_rgb_linear_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wire_rgb_linear_max": [
+        0.700040519,
+        0.584078431,
+        0.527115107
+      ],
+      "out_of_range_vertices": 0,
+      "max_srgb8_units_after_clip": 0.5222578947808149
+    },
+    "右眼  •  Iris.R": {
+      "layer": "Color",
+      "domain": "CORNER",
+      "type": "BYTE_COLOR",
+      "samples": 39936,
+      "layers_connected_to_base_color": [
+        ""
+      ],
+      "rgb_linear_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rgb_linear_max": [
+        0.701102018,
+        0.58407861,
+        0.527115226
+      ],
+      "alpha_min": 1.0,
+      "max_rgb_difference": 0.003529071807861328,
+      "wire_rgb_linear_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wire_rgb_linear_max": [
+        0.700040519,
+        0.584078431,
+        0.527115107
+      ],
+      "out_of_range_vertices": 0,
+      "max_srgb8_units_after_clip": 0.5222578947808149
+    }
+  },
+  "critical_dimensions_xyz": {
+    "• Head": [
+      0.160069056,
+      0.19426294,
+      0.327679396
+    ],
+    "Iris.R": [
+      0.033749999,
+      0.034737498,
+      0.033750057
+    ],
+    "Iris.L": [
+      0.033749999,
+      0.034737498,
+      0.033750057
+    ],
+    "Pullover": [
+      0.290572584,
+      0.215547957,
+      0.375834823
+    ],
+    "Knife-pleat skirt": [
+      0.354817837,
+      0.290809065,
+      0.316925108
+    ],
+    "Hand | relaxed.R": [
+      0.049204201,
+      0.075780766,
+      0.151107371
+    ],
+    "Sole | forepart.R": [
+      0.098931017,
+      0.234355628,
+      0.038906289
+    ],
+    "Sole | forepart.L": [
+      0.098931017,
+      0.234355628,
+      0.038906289
+    ]
+  },
+  "orientation": {
+    "method": "Horizontal anatomical proxies measured from re-imported vertices, no rig angles. Face = head bounds centre to paired eye centres. Torso = collar crescent to scarf keeper. Shoes = paired heel centres to paired toe tips.",
+    "head_center": [
+      2.4024e-05,
+      -0.043926498,
+      1.441424012
+    ],
+    "eye_midpoint": [
+      0.0,
+      -0.099593751,
+      1.49781251
+    ],
+    "crescent_center": [
+      0.004884104,
+      -0.105725843,
+      1.269779325
+    ],
+    "scarf_keeper_center": [
+      3.0232e-05,
+      0.117744148,
+      1.235099554
+    ],
+    "heel_midpoint": [
+      0.0,
+      -0.051125001,
+      0.0037625
+    ],
+    "toe_midpoint": [
+      0.0,
+      0.145977711,
+      0.019224584
+    ],
+    "angle_face_to_torso_degrees": 178.731,
+    "angle_face_to_shoes_degrees": 179.9753
+  },
+  "transfer_notes": [
+    "The GLB is a static triangle asset. Vertex counts can increase at UV seams, hard normals and material splits.",
+    "Color-aware renderers must apply COLOR_0 to the face and eyes.",
+    "Native Blender hair-curve editing, procedural bump maps and the Cycles skin shader are specific to the blend. The GLB uses the exported hair geometry and PBR materials."
+  ],
+  "failed": [],
+  "ok": true
+}

@@ -1,0 +1,88 @@
+{
+  "title": "根据参考图生成鬼角色3D模型",
+  "clock": "UTC",
+  "format_version": 2,
+  "threads": [
+    {
+      "actor": "main",
+      "thread_id": "01a2c9ad-19a6-7e32-bb85-d9541bf2a329",
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "turns": [
+        {
+          "turn_id": "01a2c9ad-1f62-7682-a9f7-31d2bc4dde7c",
+          "started_at": 1798679895,
+          "completed_at": 1798681276,
+          "status": "completed"
+        }
+      ],
+      "events": 123,
+      "images": 14
+    },
+    {
+      "actor": "uniform",
+      "thread_id": "01a2c9ad-7876-74a3-98eb-aa8f3b961b74",
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "turns": [
+        {
+          "turn_id": "01a2c9ad-789b-7e51-8642-a2c77a2398dc",
+          "started_at": 1798679918,
+          "completed_at": 1798680543,
+          "status": "completed"
+        }
+      ],
+      "events": 43,
+      "images": 3
+    },
+    {
+      "actor": "legs",
+      "thread_id": "01a2c9ad-9e4a-7183-ab8c-797bbc99ac5f",
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "turns": [
+        {
+          "turn_id": "01a2c9ad-9e75-76d3-a2a2-af1f688cee20",
+          "started_at": 1798679928,
+          "completed_at": 1798680495,
+          "status": "completed"
+        },
+        {
+          "turn_id": "01a2c9b9-3531-71f1-b75e-fe274518ed93",
+          "started_at": 1798680687,
+          "completed_at": 1798680936,
+          "status": "completed"
+        }
+      ],
+      "events": 50,
+      "images": 3
+    },
+    {
+      "actor": "hair",
+      "thread_id": "01a2c9ad-c215-7b50-9a35-f93e39f619c3",
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "turns": [
+        {
+          "turn_id": "01a2c9ad-c233-7f70-b6e6-e3a204665381",
+          "started_at": 1798679937,
+          "completed_at": 1798680559,
+          "status": "completed"
+        }
+      ],
+      "events": 36,
+      "images": 4
+    }
+  ],
+  "events": 252,
+  "event_counts": {
+    "UserMessage": 1,
+    "AgentMessage": 14,
+    "CommandExecution": 169,
+    "ImageView": 24,
+    "SubAgentActivity": 44
+  },
+  "unsuccessful_commands": 5,
+  "truncated_outputs": 2,
+  "filtered_outputs": 10
+}

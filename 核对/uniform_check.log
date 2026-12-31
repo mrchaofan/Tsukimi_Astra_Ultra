@@ -1,0 +1,65 @@
+01  |  Pullover 14592 14592 boundaries 0 flips 0
+02  |  Set-in sleeve  ·  L 11424 11424 boundaries 0 flips 0
+02  |  Set-in sleeve  ·  R 11424 11424 boundaries 0 flips 0
+03  |  Double braid cuff  ·  L 1568 1568 boundaries 0 flips 0
+03  |  Double braid cuff  ·  R 1568 1568 boundaries 0 flips 0
+04  |  Sailor flap · mitred braid 12706 12704 boundaries 0 flips 0
+05  |  Embroidered crescent 294 300 boundaries 0 flips 0
+06  |  Kerchief fold  ·  L 2016 2016 boundaries 0 flips 0
+06  |  Kerchief fold  ·  R 2016 2016 boundaries 0 flips 0
+07  |  Bias cut tail  ·  L 1470 1468 boundaries 0 flips 0
+07  |  Bias cut tail  ·  R 1470 1468 boundaries 0 flips 0
+08  |  Silk keeper 2688 2688 boundaries 0 flips 0
+09  |  Knife-pleat skirt  ·  20 folds 49200 49200 boundaries 0 flips 0
+10  |  Inner shorts  ·  L 2432 2432 boundaries 0 flips 0
+10  |  Inner shorts  ·  R 2432 2432 boundaries 0 flips 0
+11  |  Lining 106 156 boundaries 0 flips 0
+Cuff piping  L · 1 336 336 boundaries 0 flips 0
+Cuff piping  L · 2 336 336 boundaries 0 flips 0
+Cuff piping  R · 1 336 336 boundaries 0 flips 0
+Cuff piping  R · 2 336 336 boundaries 0 flips 0
+Total polygons 118800
+01  |  Pullover 02  |  Set-in sleeve  ·  L 778 extent [-114.9  -33.   228.3] .. [-88.4  22.5 403.8]
+01  |  Pullover 02  |  Set-in sleeve  ·  R 776 extent [ 88.4 -32.9 228.3] .. [114.9  22.4 403.7]
+01  |  Pullover 04  |  Sailor flap · mitred braid 160 extent [-42.9 -62.2 192.1] .. [ 42.9   0.2 197.4]
+01  |  Pullover 09  |  Knife-pleat skirt  ·  20 folds 270 extent [-86.7 -58.3 485.9] .. [ 76.9  57.  492.1]
+02  |  Set-in sleeve  ·  L 03  |  Double braid cuff  ·  L 394 extent [-165.5  -15.9  590.2] .. [-130.5   25.9  597.2]
+02  |  Set-in sleeve  ·  R 03  |  Double braid cuff  ·  R 398 extent [130.7 -15.7 589.9] .. [167.6  25.9 597.2]
+03  |  Double braid cuff  ·  L Cuff piping  L · 1 224 extent [-172.2  -15.9  590.7] .. [-130.2   26.1  596.6]
+03  |  Double braid cuff  ·  L Cuff piping  L · 2 224 extent [-175.8  -14.4  616.1] .. [-133.2   27.9  626.8]
+03  |  Double braid cuff  ·  R Cuff piping  R · 1 224 extent [130.2 -15.9 590.7] .. [172.2  26.1 596.6]
+03  |  Double braid cuff  ·  R Cuff piping  R · 2 223 extent [133.2 -14.4 616.1] .. [175.8  27.9 626.8]
+04  |  Sailor flap · mitred braid 05  |  Embroidered crescent 136 extent [ -7.1 -85.1 283.8] .. [ 14.  -83.7 299. ]
+04  |  Sailor flap · mitred braid 06  |  Kerchief fold  ·  L 248 extent [-17.8  72.9 287.6] .. [ -8.4  88.5 306.9]
+04  |  Sailor flap · mitred braid 06  |  Kerchief fold  ·  R 248 extent [  8.4  72.9 287.6] .. [ 17.8  88.5 306.9]
+04  |  Sailor flap · mitred braid 08  |  Silk keeper 58 extent [-18.1  84.8 302.8] .. [-12.4  88.3 306.9]
+06  |  Kerchief fold  ·  L 07  |  Bias cut tail  ·  L 32 extent [-11.5  90.6 316.7] .. [ -0.6  96.5 319.6]
+06  |  Kerchief fold  ·  L 08  |  Silk keeper 170 extent [-15.8  80.  305.9] .. [ -5.5  89.  311.1]
+06  |  Kerchief fold  ·  R 07  |  Bias cut tail  ·  R 27 extent [  0.5  92.2 316.7] .. [ 11.7  95.5 319.7]
+06  |  Kerchief fold  ·  R 08  |  Silk keeper 162 extent [  4.8  83.5 306.1] .. [ 14.5  91.6 311.2]
+07  |  Bias cut tail  ·  L 08  |  Silk keeper 54 extent [-13.9  93.7 325.9] .. [-10.9  94.4 326.4]
+07  |  Bias cut tail  ·  R 08  |  Silk keeper 38 extent [ 13.9  99.5 329.9] .. [ 16.  100.  330.7]
+10  |  Inner shorts  ·  L 11  |  Lining 350 extent [-75.1 -44.1 515.4] .. [-3.000e-01  5.110e+01  5.255e+02]
+10  |  Inner shorts  ·  R 11  |  Lining 350 extent [ 3.000e-01 -4.410e+01  5.154e+02] .. [ 75.1  51.1 525.5]
+SKIRT WIDTH 625 129.03
+SKIRT WIDTH 630 132.25
+SKIRT WIDTH 635 132.25
+SKIRT WIDTH 640 134.82
+SKIRT WIDTH 645 134.82
+SKIRT WIDTH 650 136.76
+SKIRT WIDTH 655 136.76
+SKIRT WIDTH 660 138.19
+SKIRT WIDTH 665 138.19
+SKIRT WIDTH 670 139.18
+SKIRT WIDTH 675 139.18
+SKIRT WIDTH 680 139.82
+SKIRT WIDTH 685 140.24
+SKIRT WIDTH 690 140.24
+SKIRT WIDTH 695 140.58
+SKIRT WIDTH 700 140.96
+SKIRT WIDTH 705 141.9
+SKIRT WIDTH 710 142.0
+SKIRT WIDTH 715 142.0
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit

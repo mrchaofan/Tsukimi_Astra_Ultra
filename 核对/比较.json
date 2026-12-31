@@ -1,0 +1,41 @@
+{
+ "P1": {
+  "head_self_contacts": 0,
+  "head_blouse_contacts": [
+   [
+    "01  |  Pullover",
+    96
+   ]
+  ],
+  "anchors": 188,
+  "rms": 0.7072475038718115,
+  "maximum": 5.231859390742279,
+  "worst_id": 3069
+ },
+ "P2": {
+  "head_self_contacts": 0,
+  "head_blouse_contacts": [
+   [
+    "01  |  Pullover",
+    0
+   ]
+  ],
+  "anchors": 188,
+  "rms": 0.403595600691676,
+  "maximum": 1.176493523563314,
+  "worst_id": 269
+ },
+ "P3": {
+  "head_self_contacts": 0,
+  "head_blouse_contacts": [
+   [
+    "01  |  Pullover",
+    0
+   ]
+  ],
+  "anchors": 188,
+  "rms": 0.403595600691676,
+  "maximum": 1.176493523563314,
+  "worst_id": 269
+ }
+}

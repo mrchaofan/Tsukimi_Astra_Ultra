@@ -1,0 +1,6 @@
+* -text
+*.blend binary
+*.glb binary
+*.npy binary
+*.png binary
+*.jpg binary

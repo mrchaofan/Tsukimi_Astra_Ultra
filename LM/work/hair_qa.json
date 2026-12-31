@@ -1,0 +1,232 @@
+{
+  "scalp": "Yue • Head",
+  "scalp_uv": "UVMap",
+  "strands": {
+    "L · Tucked • Outer satin": {
+      "count": 3580,
+      "knots": 31,
+      "root_error_mm": 0.00017162243455549835,
+      "mean_surface_gap_mm": 9.054805991807086e-05,
+      "max_surface_gap_mm": 0.00047833646021899767,
+      "max_translation_error_mm": 0.00011944192138140845
+    },
+    "L · Tucked • Undercurl": {
+      "count": 1850,
+      "knots": 27,
+      "root_error_mm": 0.0001703349671137465,
+      "mean_surface_gap_mm": 8.76448891250702e-05,
+      "max_surface_gap_mm": 0.0003904731045167864,
+      "max_translation_error_mm": 0.00011921231537942473
+    },
+    "R · Loose • Outer satin": {
+      "count": 3580,
+      "knots": 31,
+      "root_error_mm": 0.00017522610575217826,
+      "mean_surface_gap_mm": 9.27920921019184e-05,
+      "max_surface_gap_mm": 0.00047947651182767004,
+      "max_translation_error_mm": 0.00011920931772328581
+    },
+    "R · Loose • Undercurl": {
+      "count": 1850,
+      "knots": 27,
+      "root_error_mm": 0.00017706100417645004,
+      "mean_surface_gap_mm": 9.112965968295151e-05,
+      "max_surface_gap_mm": 0.00039668179852014873,
+      "max_translation_error_mm": 0.00011926810022994697
+    },
+    "Lace fringe • Fine": {
+      "count": 259,
+      "knots": 19,
+      "root_error_mm": 0.0001430773118618088,
+      "mean_surface_gap_mm": 6.780814192767142e-05,
+      "max_surface_gap_mm": 0.0002937397312052781,
+      "max_translation_error_mm": 7.519167871806699e-06
+    },
+    "L • Sweep • Fine": {
+      "count": 193,
+      "knots": 19,
+      "root_error_mm": 0.00014723390895305863,
+      "mean_surface_gap_mm": 5.6193964433898034e-05,
+      "max_surface_gap_mm": 0.00022544162447957206,
+      "max_translation_error_mm": 9.846319291030576e-06
+    },
+    "L • Curtain • Fine": {
+      "count": 298,
+      "knots": 19,
+      "root_error_mm": 0.00016254248519030577,
+      "mean_surface_gap_mm": 7.010130921683325e-05,
+      "max_surface_gap_mm": 0.0002894479109727399,
+      "max_translation_error_mm": 1.5145943695215047e-05
+    },
+    "L • Temple • Fine": {
+      "count": 92,
+      "knots": 19,
+      "root_error_mm": 0.0001192604265232093,
+      "mean_surface_gap_mm": 7.377636501715301e-06,
+      "max_surface_gap_mm": 3.071953003086492e-05,
+      "max_translation_error_mm": 1.7137138721040584e-05
+    },
+    "R • Curtain • Fine": {
+      "count": 298,
+      "knots": 19,
+      "root_error_mm": 0.00015521309189258118,
+      "mean_surface_gap_mm": 7.620405066697687e-05,
+      "max_surface_gap_mm": 0.0002981545321745216,
+      "max_translation_error_mm": 1.4925348499999938e-05
+    },
+    "R • Temple • Fine": {
+      "count": 92,
+      "knots": 19,
+      "root_error_mm": 0.00011941106317614082,
+      "mean_surface_gap_mm": 7.27987026216681e-06,
+      "max_surface_gap_mm": 1.666000493116826e-05,
+      "max_translation_error_mm": 1.591444015501889e-05
+    }
+  },
+  "meshes": {
+    "L · Tucked • Silhouette": {
+      "verts": 17500,
+      "faces": 17100,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 1313.2027579994842,
+      "degenerate": 0,
+      "finite": true
+    },
+    "L · Tucked • Contours": {
+      "verts": 14112,
+      "faces": 13752,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 124.51433417501718,
+      "degenerate": 0,
+      "finite": true
+    },
+    "L · Tucked • Whispers": {
+      "verts": 10120,
+      "faces": 9890,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 1.0345516889991215,
+      "degenerate": 0,
+      "finite": true
+    },
+    "R · Loose • Silhouette": {
+      "verts": 17500,
+      "faces": 17100,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 1447.7894196188124,
+      "degenerate": 0,
+      "finite": true
+    },
+    "R · Loose • Contours": {
+      "verts": 14112,
+      "faces": 13752,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 135.44067700651888,
+      "degenerate": 0,
+      "finite": true
+    },
+    "R · Loose • Whispers": {
+      "verts": 10120,
+      "faces": 9890,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.9936075163002898,
+      "degenerate": 0,
+      "finite": true
+    },
+    "Lace fringe • Filaments": {
+      "verts": 6840,
+      "faces": 6624,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.24930573795320973,
+      "degenerate": 0,
+      "finite": true
+    },
+    "L • Sweep • Filaments": {
+      "verts": 4275,
+      "faces": 4140,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.22167607735437295,
+      "degenerate": 0,
+      "finite": true
+    },
+    "L • Curtain • Filaments": {
+      "verts": 8075,
+      "faces": 7820,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.920721697268758,
+      "degenerate": 0,
+      "finite": true
+    },
+    "L • Temple • Filaments": {
+      "verts": 2470,
+      "faces": 2392,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.07755169693098843,
+      "degenerate": 0,
+      "finite": true
+    },
+    "R • Curtain • Filaments": {
+      "verts": 8075,
+      "faces": 7820,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 1.0374345655596935,
+      "degenerate": 0,
+      "finite": true
+    },
+    "R • Temple • Filaments": {
+      "verts": 2470,
+      "faces": 2392,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.0835482162567462,
+      "degenerate": 0,
+      "finite": true
+    },
+    "Hairpin 1 • Gilt": {
+      "verts": 348,
+      "faces": 338,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.13554951449015984,
+      "degenerate": 0,
+      "finite": true
+    },
+    "Hairpin 1 • Clasp": {
+      "verts": 348,
+      "faces": 338,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.07224976932972955,
+      "degenerate": 0,
+      "finite": true
+    },
+    "Hairpin 2 • Gilt": {
+      "verts": 348,
+      "faces": 338,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.12961671309396,
+      "degenerate": 0,
+      "finite": true
+    },
+    "Hairpin 2 • Clasp": {
+      "verts": 348,
+      "faces": 338,
+      "nonmanifold": 0,
+      "inconsistent": 0,
+      "volume_cm3": 0.07037941982924548,
+      "degenerate": 0,
+      "finite": true
+    }
+  }
+}

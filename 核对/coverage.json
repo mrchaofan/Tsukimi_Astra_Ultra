@@ -1,0 +1,70 @@
+{
+ "status": "READY",
+ "usable": [
+  "angle_extra",
+  "front",
+  "oblique",
+  "profile",
+  "upper"
+ ],
+ "targets": {
+  "angle_extra": [
+   "chin",
+   "eye",
+   "mouth",
+   "nose"
+  ],
+  "front": [
+   "chin",
+   "eye",
+   "mouth",
+   "nose"
+  ],
+  "oblique": [
+   "chin",
+   "eye",
+   "mouth",
+   "nose"
+  ],
+  "profile": [
+   "chin",
+   "eye",
+   "mouth",
+   "nose"
+  ],
+  "upper": [
+   "chin",
+   "eye",
+   "mouth",
+   "nose"
+  ]
+ },
+ "coverage": {
+  "front": [
+   "front"
+  ],
+  "oblique": [
+   "angle_extra"
+  ],
+  "profile": [
+   "profile"
+  ],
+  "upper_oblique": [
+   "upper"
+  ]
+ },
+ "missing_angles": [],
+ "missing_parts": [],
+ "unresolved": {},
+ "holdouts": [],
+ "issues": [
+  {
+   "code": "OFF_AXIS",
+   "view": "oblique",
+   "message": "可信角区间未落入平视或高位斜侧基准，保留可辨部位"
+  }
+ ],
+ "copies": {},
+ "protrusion": {},
+ "unsupported_protrusion": {}
+}

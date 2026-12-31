@@ -1,0 +1,241 @@
+{
+ "scope": "full",
+ "files": [
+  {
+   "id": "frontsource",
+   "path": "来源/参考图.png",
+   "size": [
+    1360,
+    1536
+   ],
+   "digest": "deb435af92d809f3487e507d84246abed4d9aa2c9716ca7ea955704007585e4d",
+   "regions": [
+    "front",
+    "profile"
+   ]
+  },
+  {
+   "id": "obliquesource",
+   "path": "来源/angles.png",
+   "size": [
+    1777,
+    885
+   ],
+   "digest": "528b4ae066fe560be4b7fc3280a8468c6d35aba3c0b6b745b702dad0fcaf3307",
+   "regions": [
+    "oblique",
+    "upper"
+   ]
+  },
+  {
+   "id": "angle_extrasource",
+   "path": "来源/oblique.png",
+   "size": [
+    1254,
+    1254
+   ],
+   "digest": "1d83d9104654f20f45f51462f5a633df1f7e7fcc4d4baf51452196623e597f70",
+   "regions": [
+    "angle_extra"
+   ]
+  }
+ ],
+ "required_parts": [
+  "eye",
+  "nose",
+  "mouth",
+  "chin"
+ ],
+ "views": [
+  {
+   "id": "front",
+   "kind": "ai",
+   "pixels": "pixel-front",
+   "mirrored": false,
+   "crop": [
+    0,
+    0,
+    680,
+    1536
+   ],
+   "baseline_visible": true,
+   "requested": {
+    "yaw": 0,
+    "elevation": 0
+   },
+   "camera": {
+    "yaw": -0.9903800362698562,
+    "elevation": 0.444423340364281,
+    "roll": -0.043133528234944936,
+    "proof": "front.json",
+    "stable": true,
+    "yaw_range": [
+     -1.805938946122542,
+     0.6303958538606821
+    ],
+    "elevation_range": [
+     -1.2485257860408128,
+     1.2093753996757466
+    ]
+   },
+   "parts": {
+    "eye": "DESIGN",
+    "nose": "DESIGN",
+    "mouth": "DESIGN",
+    "chin": "DESIGN"
+   }
+  },
+  {
+   "id": "profile",
+   "kind": "ai",
+   "pixels": "pixel-profile",
+   "mirrored": false,
+   "crop": [
+    680,
+    0,
+    1360,
+    1536
+   ],
+   "baseline_visible": true,
+   "requested": {
+    "yaw": 90,
+    "elevation": 0
+   },
+   "camera": {
+    "yaw": 89.4540418788433,
+    "elevation": -0.36524303993715923,
+    "roll": 0.24874266328285013,
+    "proof": "profile.json",
+    "stable": true,
+    "yaw_range": [
+     86.83655380154084,
+     91.20219316468557
+    ],
+    "elevation_range": [
+     -1.0228184974601768,
+     0.4846661742989494
+    ]
+   },
+   "parts": {
+    "eye": "DESIGN",
+    "nose": "DESIGN",
+    "mouth": "DESIGN",
+    "chin": "DESIGN"
+   }
+  },
+  {
+   "id": "oblique",
+   "kind": "ai",
+   "pixels": "pixel-oblique",
+   "mirrored": false,
+   "crop": [
+    0,
+    0,
+    888,
+    885
+   ],
+   "baseline_visible": true,
+   "requested": {
+    "yaw": 45,
+    "elevation": 0
+   },
+   "camera": {
+    "yaw": 33.303960197156414,
+    "elevation": 1.2250527546969543,
+    "roll": -0.5634162971845657,
+    "proof": "oblique.json",
+    "stable": true,
+    "yaw_range": [
+     26.319006273633246,
+     35.75890109412643
+    ],
+    "elevation_range": [
+     -3.3228251519635266,
+     2.8097124106449574
+    ]
+   },
+   "parts": {
+    "eye": "DESIGN",
+    "nose": "DESIGN",
+    "mouth": "DESIGN",
+    "chin": "DESIGN"
+   }
+  },
+  {
+   "id": "upper",
+   "kind": "ai",
+   "pixels": "pixel-upper",
+   "mirrored": false,
+   "crop": [
+    888,
+    0,
+    1777,
+    885
+   ],
+   "baseline_visible": true,
+   "requested": {
+    "yaw": 45,
+    "elevation": 25
+   },
+   "camera": {
+    "yaw": 32.959774199778714,
+    "elevation": 19.042443698196497,
+    "roll": 0.19600420821920708,
+    "proof": "upper.json",
+    "stable": true,
+    "yaw_range": [
+     31.744942057325574,
+     38.79992016166982
+    ],
+    "elevation_range": [
+     15.3031767691124,
+     22.736879606102256
+    ]
+   },
+   "parts": {
+    "eye": "DESIGN",
+    "nose": "DESIGN",
+    "mouth": "DESIGN",
+    "chin": "DESIGN"
+   }
+  },
+  {
+   "id": "angle_extra",
+   "kind": "ai",
+   "pixels": "pixel-angle_extra",
+   "mirrored": false,
+   "crop": [
+    0,
+    0,
+    1254,
+    1254
+   ],
+   "baseline_visible": true,
+   "requested": {
+    "yaw": 45,
+    "elevation": 0
+   },
+   "camera": {
+    "yaw": 38.417875795259754,
+    "elevation": 0.3952377942380014,
+    "roll": -0.5174649193711364,
+    "proof": "angle_extra.json",
+    "stable": true,
+    "yaw_range": [
+     32.78710992004335,
+     39.60776212154809
+    ],
+    "elevation_range": [
+     -9.068467318361753,
+     4.164821872186577
+    ]
+   },
+   "parts": {
+    "eye": "DESIGN",
+    "nose": "DESIGN",
+    "mouth": "DESIGN",
+    "chin": "DESIGN"
+   }
+  }
+ ]
+}
